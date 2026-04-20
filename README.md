@@ -1,10 +1,10 @@
-# 📝 InsecureNotes
+# InsecureNotes
 
 Aplicación web desarrollada en **PHP puro (sin frameworks)** 
 
 ---
 
-## ⚠️ Advertencia Importante
+## Advertencia Importante
 
 Este sistema es **intencionalmente inseguro**.
 Contiene múltiples vulnerabilidades críticas como:
